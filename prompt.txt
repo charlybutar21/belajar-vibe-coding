@@ -1,0 +1,27 @@
+Buatkan issue.md, berisi planning untuk mengembangkan project ini oleh programmer atau model yang lebih murah
+yang mengimplementasikan.
+
+Isi dari planning ini mencakup:
+
+- buat table users:
+    - id (primary key, auto increment)
+    - name (string) not null
+    - email (string, unique) not null
+    - password (string) not null (password adalah hash dari bycrypt)
+    - created_at (timestamp) default current_timestamp
+
+- buatkan API dan fungsi untuk register user di web aplikasi ini:
+    - Method: POST
+    - Endpoint: /api/register
+    - Request body: { name, email, password }
+    - Response: { "data": "OK"  }
+
+    dan error handling jika email sudah terdaftar atau data tidak valid.
+
+Structure folder dalam src harus menerapkan prinsip clean architecture, dengan pemisahan antara domain, usecase, dan interface.
+
+Structure file gunakan best practice di industri tech 2026 aja
+
+Jelaskan tahapan yangharus dilakukan untuk mengimplementasikan fitur register user ini, termasuk pembuatan database, API endpoint, dan error handling.
+
+Anggap yang mengimplementasikan adalah programmer atau model yang lebih murah, sehingga instruksi harus jelas dan mudah diikuti.
